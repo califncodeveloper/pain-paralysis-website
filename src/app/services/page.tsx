@@ -7,16 +7,16 @@ import {
 } from "@/components/services";
 
 export const metadata: Metadata = {
-  title: "Hospital Inpatient Care & Specialized Rehabilitation Services - Virugambakkam",
+  title: "Hospital & Specialized Rehabilitation Services - Chennai",
   description:
-    "Explore 25-bedded, 24-hour hospital inpatient care, robotic neuro rehabilitation, comprehensive pain management, non-surgical spine decompression, and advanced physiotherapy in Virugambakkam, Chennai.",
+    "Explore robotic neuro rehabilitation, advanced physiotherapy, inpatient specialty care, comprehensive pain management, and non-surgical spine decompression in Chennai.",
   alternates: {
     canonical: "https://painandparalysis.com/services",
   },
   openGraph: {
-    title: "Hospital Inpatient Care & Specialized Rehabilitation Services | Pain & Paralysis Hospital",
+    title: "Hospital & Specialized Rehabilitation Services | Pain & Paralysis Hospital",
     description:
-      "Explore 25-bedded, 24-hour hospital inpatient care, robotic neuro rehabilitation, comprehensive pain management, non-surgical spine decompression, and advanced physiotherapy in Virugambakkam, Chennai.",
+      "Explore robotic neuro rehabilitation, advanced physiotherapy, inpatient specialty care, and comprehensive pain management in Chennai.",
     url: "https://painandparalysis.com/services",
     siteName: "Pain & Paralysis Hospital",
     images: [

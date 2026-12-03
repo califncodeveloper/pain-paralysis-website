@@ -100,7 +100,7 @@ export const Header: React.FC = () => {
             <div className="flex items-center gap-6">
               <span className="inline-flex items-center gap-1.5 font-medium">
                 <MapPin className="w-3.5 h-3.5 text-primary shrink-0" />
-                <span>{clinicContactInfo.area}, Chennai</span>
+                <span>{clinicContactInfo.city}, {clinicContactInfo.state}</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="w-3.5 h-3.5 text-primary shrink-0" />
@@ -108,19 +108,33 @@ export const Header: React.FC = () => {
               </span>
             </div>
 
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-5">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary">
                 <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-                <span>25-Bedded, 24-Hour Hospital</span>
+                <span>Neuro Rehab &amp; Physiotherapy</span>
               </span>
-              <a
-                href={`tel:${clinicContactInfo.phone}`}
-                className="inline-flex items-center gap-1.5 font-semibold text-primary hover:text-secondary transition-colors"
-                aria-label={`Call Clinic Helpline ${clinicContactInfo.phoneDisplay}`}
-              >
-                <Phone className="w-3.5 h-3.5 shrink-0" />
-                <span>{clinicContactInfo.phoneDisplay}</span>
-              </a>
+              <div className="flex items-center gap-3">
+                <a
+                  href={`tel:${clinicContactInfo.phone}`}
+                  className="inline-flex items-center gap-1.5 font-semibold text-primary hover:text-secondary transition-colors"
+                  aria-label={`Call Hospital Helpline ${clinicContactInfo.phoneDisplay}`}
+                >
+                  <Phone className="w-3.5 h-3.5 shrink-0" />
+                  <span>{clinicContactInfo.phoneDisplay}</span>
+                </a>
+                {clinicContactInfo.secondaryPhone && (
+                  <>
+                    <span className="opacity-30">|</span>
+                    <a
+                      href={`tel:${clinicContactInfo.secondaryPhone}`}
+                      className="inline-flex items-center gap-1.5 font-semibold text-primary hover:text-secondary transition-colors"
+                      aria-label={`Call Hospital Helpline ${clinicContactInfo.secondaryPhoneDisplay}`}
+                    >
+                      <span>{clinicContactInfo.secondaryPhoneDisplay}</span>
+                    </a>
+                  </>
+                )}
+              </div>
             </div>
           </div>
         </div>

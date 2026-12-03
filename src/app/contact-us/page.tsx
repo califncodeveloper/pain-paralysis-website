@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import { ContactHero, ContactView } from "@/components/contact";
 
 export const metadata: Metadata = {
-  title: "Contact Us - 25-Bed Hospital & Consultations in Virugambakkam",
+  title: "Contact Us - Book Your Consultation in Chennai",
   description:
-    "Get in touch with Pain & Paralysis Hospital in Virugambakkam, Chennai. Schedule 25-bed inpatient admissions, robotic neuro rehabilitation, non-surgical spine decompression, and pain management assessments.",
+    "Contact Pain & Paralysis Hospital in Chennai. Call +91 80155 59609 or +91 96771 33564 to schedule neuro rehabilitation, robotic neuro care, or advanced physiotherapy consultations.",
   alternates: {
     canonical: "https://painandparalysis.com/contact-us",
   },
   openGraph: {
-    title: "Contact Us - Hospital Care & Consultations | Pain & Paralysis Hospital",
+    title: "Contact Us - Book Your Consultation | Pain & Paralysis Hospital",
     description:
-      "Get in touch with Pain & Paralysis Hospital in Virugambakkam, Chennai. Schedule 25-bed inpatient admissions, robotic neuro rehabilitation, non-surgical spine decompression, and pain management assessments.",
+      "Contact Pain & Paralysis Hospital in Chennai. Schedule neuro rehabilitation, robotic neuro care, and advanced physiotherapy consultations.",
     url: "https://painandparalysis.com/contact-us",
     siteName: "Pain & Paralysis Hospital",
     locale: "en_IN",

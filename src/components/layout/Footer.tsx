@@ -62,13 +62,13 @@ export const Footer: React.FC = () => {
               />
             </Link>
             <p className="text-teal-100/80 text-sm sm:text-[15px] leading-relaxed">
-              25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai specializing
-              in Inpatient Care, Robotic Neuro Rehabilitation, and Comprehensive
-              Pain Management.
+              Pain &amp; Paralysis Hospital in Chennai specializing in Advanced
+              Neuro Rehabilitation, Robotic Neuro Care, Advanced Physiotherapy,
+              and Inpatient Specialty Care.
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap items-center gap-3">
             <Button
               href="/contact-us"
               variant="white"
@@ -78,7 +78,7 @@ export const Footer: React.FC = () => {
               iconPosition="left"
               className="font-semibold shadow-lg hover:bg-primary hover:!text-white"
             >
-              Book Clinical Consultation
+              Book Your Consultation
             </Button>
             <a
               href={`tel:${clinicContactInfo.phone}`}
@@ -87,6 +87,15 @@ export const Footer: React.FC = () => {
               <Phone className="w-4 h-4 text-accent" />
               <span>{clinicContactInfo.phoneDisplay}</span>
             </a>
+            {clinicContactInfo.secondaryPhone && (
+              <a
+                href={`tel:${clinicContactInfo.secondaryPhone}`}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors border border-white/15"
+              >
+                <Phone className="w-4 h-4 text-accent" />
+                <span>{clinicContactInfo.secondaryPhoneDisplay}</span>
+              </a>
+            )}
           </div>
         </div>
 
@@ -96,11 +105,11 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-4 space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 text-accent text-xs font-semibold uppercase tracking-wider">
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span>25-Bed Hospital • 24 Hours</span>
+              <span>Neuro Rehab &amp; Physiotherapy</span>
             </div>
 
             <h3 className="font-heading text-xl text-white font-semibold tracking-wide">
-              Virugambakkam Hospital
+              Chennai Hospital
             </h3>
 
             <div className="space-y-3.5 text-sm text-teal-100/80 leading-relaxed">
@@ -259,7 +268,7 @@ export const Footer: React.FC = () => {
         {/* Medical Disclaimer Callout */}
         <div className="pt-8 pb-6 border-b border-white/10 text-xs text-teal-100/60 leading-relaxed">
           <p>
-            <strong>Medical Notice:</strong> Information presented on this website is for educational and clinical guidance only and does not substitute for an individual physician consultation or clinical diagnosis. Rehabilitation protocols and treatment durations are determined following in-person biomechanical evaluation at Pain & Paralysis Clinic, Madhanandapuram, Chennai.
+            <strong>Medical Notice:</strong> Information presented on this website is for educational and clinical guidance only and does not substitute for an individual physician consultation or clinical diagnosis. Rehabilitation protocols and treatment durations are determined following in-person clinical evaluation at Pain &amp; Paralysis Hospital, Chennai.
           </p>
         </div>
 

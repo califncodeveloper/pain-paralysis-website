@@ -13,16 +13,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://painandparalysis.com"),
   title: {
-    default: "Pain & Paralysis Hospital | 25-Bed Hospital & Rehabilitation Chennai",
+    default: "Pain & Paralysis Hospital | Advanced Neuro Rehabilitation & Physiotherapy Chennai",
     template: "%s | Pain & Paralysis Hospital",
   },
   description:
-    "25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai specializing in inpatient rehabilitation, robotic neuro rehabilitation, non-surgical spine decompression, and comprehensive pain management.",
+    "Pain & Paralysis Hospital in Chennai specializing in Advanced Neuro Rehabilitation, Robotic Neuro Care, Advanced Physiotherapy, and Inpatient Specialty Care.",
   keywords: [
     "Pain and Paralysis Hospital",
-    "24 Hour Hospital Virugambakkam",
-    "Inpatient Rehabilitation Chennai",
+    "Neuro Rehabilitation Hospital Chennai",
     "Robotic Neuro Rehabilitation",
+    "Advanced Physiotherapy Chennai",
     "Spine Decompression Chennai",
     "Pain Management Hospital Chennai",
     "Dr Dinesh Anandhan",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://painandparalysis.com",
     siteName: "Pain & Paralysis Hospital",
-    title: "Pain & Paralysis Hospital | 25-Bed Hospital & Rehabilitation Chennai",
+    title: "Pain & Paralysis Hospital | Advanced Neuro Rehabilitation & Physiotherapy Chennai",
     description:
-      "25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai offering inpatient rehabilitation, robotic neuro rehabilitation, and comprehensive pain management.",
+      "Advanced Neuro Rehabilitation, Robotic Neuro Care, Advanced Physiotherapy, and Inpatient Specialty Care in Chennai.",
     images: [
       {
         url: "/images/logo/logo-color.webp",
@@ -60,9 +60,9 @@ const hospitalSchema = {
   "@type": "Hospital",
   name: "Pain & Paralysis Hospital",
   description:
-    "25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai specializing in inpatient care, robotic neuro rehabilitation, computerized spinal decompression, and comprehensive pain management.",
+    "Pain & Paralysis Hospital in Chennai specializing in advanced neuro rehabilitation, robotic neuro care, advanced physiotherapy, and inpatient specialty care.",
   url: "https://painandparalysis.com",
-  telephone: "+91-80155-59609",
+  telephone: ["+91-80155-59609", "+91-96771-33564"],
   address: {
     "@type": "PostalAddress",
     streetAddress: "Virugambakkam",

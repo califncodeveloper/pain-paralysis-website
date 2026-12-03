@@ -242,31 +242,15 @@ export const ContactForm: React.FC = () => {
       <div className="border-b border-secondary/10 pb-5 mb-6">
         <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-primary mb-2">
           <span className="w-2 h-2 rounded-full bg-primary" aria-hidden="true" />
-          Appointment &amp; Inquiry Form
+          Book Your Consultation
         </div>
         <h2 className="font-heading text-2xl sm:text-3xl font-semibold text-secondary">
           Send Us a Message
         </h2>
         <p className="text-sm text-charcoal/80 font-sans mt-2 leading-relaxed">
-          Fill out the details below to inquire about clinical consultations, rehabilitation schedules, or treatment suitability.
+          Share your contact details and treatment needs, or call us directly at {clinicContactInfo.phoneDisplay}
+          {clinicContactInfo.secondaryPhoneDisplay ? ` / ${clinicContactInfo.secondaryPhoneDisplay}` : ""}.
         </p>
-      </div>
-
-      {/* Integration Status Notice Box */}
-      <div
-        className="mb-6 p-4 rounded-xl bg-slate-50 border border-secondary/15 text-xs text-charcoal/80 flex items-start gap-3"
-        role="region"
-        aria-label="Online Consultation Form Notice"
-      >
-        <Info className="w-4 h-4 text-primary shrink-0 mt-0.5" aria-hidden="true" />
-        <div className="space-y-1">
-          <p className="font-medium text-secondary">
-            Online Consultation Form Status
-          </p>
-          <p className="leading-relaxed">
-            Direct web form transmission is currently in staging and awaiting primary clinic backend integration. The clinic&apos;s published telephone line ({clinicContactInfo.phoneDisplay}) is sourced from reference listings and remains awaiting primary clinic confirmation. Please refer to our published facility address and Google Maps directions below for location details.
-          </p>
-        </div>
       </div>
 
       {/* Submission Feedback Banner */}
@@ -275,33 +259,33 @@ export const ContactForm: React.FC = () => {
           ref={statusBannerRef}
           role="alert"
           aria-live="polite"
-          className="mb-6 p-5 rounded-xl bg-amber-50/90 border border-amber-300 text-amber-900 flex items-start gap-3 shadow-xs animate-in fade-in duration-300"
+          className="mb-6 p-5 rounded-xl bg-teal-50/90 border border-primary/30 text-secondary flex items-start gap-3 shadow-xs animate-in fade-in duration-300"
         >
-          <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
+          <Info className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden="true" />
           <div className="space-y-2 text-xs sm:text-sm leading-relaxed">
-            <h3 className="font-semibold text-amber-950 font-heading text-base">
-              Online Submission Gateway Pending Integration
+            <h3 className="font-semibold text-secondary font-heading text-base">
+              Thank You — Quick Call for Immediate Slot Confirmation
             </h3>
             <p>
-              Thank you for preparing your consultation inquiry. Direct online form transmission is currently awaiting primary clinic backend and email service integration.
+              For the fastest appointment scheduling, please call our hospital desk directly on either number below:
             </p>
-            <p className="font-medium text-amber-950">
-              Your entered details have been preserved above and will not be lost.
-            </p>
-            <p className="text-xs text-amber-900/90 leading-relaxed">
-              Please note that the clinic&apos;s published telephone line ({clinicContactInfo.phoneDisplay}) is sourced from reference listings and remains awaiting primary clinic confirmation before active telephone scheduling can be guaranteed. You can review our confirmed facility location and Google Maps navigation details below.
-            </p>
-            <div className="pt-2 flex flex-wrap items-center gap-3">
+            <div className="pt-1 flex flex-wrap items-center gap-3">
               <a
                 href={`tel:${clinicContactInfo.phone}`}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-secondary text-white font-medium text-xs hover:bg-primary transition-colors shadow-xs"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-white font-semibold text-xs hover:bg-secondary transition-colors shadow-xs"
               >
                 <Phone className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Published Line: {clinicContactInfo.phoneDisplay}</span>
+                <span>Call {clinicContactInfo.phoneDisplay}</span>
               </a>
-              <span className="text-[11px] font-medium text-amber-900 bg-amber-100/80 px-2 py-0.5 rounded border border-amber-300/80">
-                Awaiting primary clinic confirmation
-              </span>
+              {clinicContactInfo.secondaryPhone && (
+                <a
+                  href={`tel:${clinicContactInfo.secondaryPhone}`}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-secondary text-white font-semibold text-xs hover:bg-primary transition-colors shadow-xs"
+                >
+                  <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Call {clinicContactInfo.secondaryPhoneDisplay}</span>
+                </a>
+              )}
             </div>
           </div>
         </div>

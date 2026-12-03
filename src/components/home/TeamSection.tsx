@@ -139,7 +139,7 @@ export const TeamSection: React.FC = () => {
                   •
                 </span>
                 <span className="inline-flex items-center rounded-full bg-[#105156]/10 px-3 py-0.5 text-xs font-semibold text-secondary">
-                  25-Bed Hospital Virugambakkam
+                  Pain &amp; Paralysis Hospital, Chennai
                 </span>
               </div>
             </div>
@@ -207,8 +207,18 @@ export const TeamSection: React.FC = () => {
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-surface hover:bg-primary/10 text-secondary hover:text-primary text-sm font-semibold transition-all border border-secondary/15"
               >
                 <Phone className="w-4 h-4 text-primary" />
-                <span>Call {clinicContactInfo.phoneDisplay}</span>
+                <span>{clinicContactInfo.phoneDisplay}</span>
               </a>
+
+              {clinicContactInfo.secondaryPhone && (
+                <a
+                  href={`tel:${clinicContactInfo.secondaryPhone}`}
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-surface hover:bg-primary/10 text-secondary hover:text-primary text-sm font-semibold transition-all border border-secondary/15"
+                >
+                  <Phone className="w-4 h-4 text-primary" />
+                  <span>{clinicContactInfo.secondaryPhoneDisplay}</span>
+                </a>
+              )}
             </div>
           </div>
         </div>

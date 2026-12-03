@@ -144,7 +144,7 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
                           type="button"
                           onClick={() => setIsServicesExpanded(!isServicesExpanded)}
                           className="p-1 text-secondary/70 hover:text-primary transition-colors"
-                          aria-label="Toggle all 14 services submenu"
+                          aria-label="Toggle services submenu"
                         >
                           <ChevronDown
                             className={`w-4 h-4 transition-transform duration-200 ${
@@ -239,6 +239,16 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose }) => {
               <Phone className="w-4 h-4 text-primary" />
               <span>Call: {clinicContactInfo.phoneDisplay}</span>
             </a>
+
+            {clinicContactInfo.secondaryPhone && (
+              <a
+                href={`tel:${clinicContactInfo.secondaryPhone}`}
+                className="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-full border border-primary/30 text-secondary hover:bg-primary/5 text-sm font-semibold transition-colors"
+              >
+                <Phone className="w-4 h-4 text-primary" />
+                <span>Call: {clinicContactInfo.secondaryPhoneDisplay}</span>
+              </a>
+            )}
           </div>
 
           {/* Clinic Contact & Operating Hours */}

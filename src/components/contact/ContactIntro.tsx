@@ -22,8 +22,8 @@ export const ContactIntro: React.FC = () => {
       <Container size="standard">
         <SectionHeading
           eyebrow="PATIENT CONSULTATION"
-          title="Outpatient Inquiries & Information"
-          description="General information regarding clinic location, appointment inquiries, and non-surgical care modalities at our Madhanandapuram, Chennai center."
+          title="Consultations &amp; Hospital Inquiries"
+          description="Simple, direct access to our neuro rehabilitation, advanced physiotherapy, and inpatient care team in Chennai."
           align="center"
           accent
           className="mb-8 sm:mb-12"

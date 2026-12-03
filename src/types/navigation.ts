@@ -35,6 +35,8 @@ export interface ClinicContactInfo {
   postalCode: string;
   phone: string;
   phoneDisplay: string;
+  secondaryPhone?: string;
+  secondaryPhoneDisplay?: string;
   mapsUrl: string;
   mapEmbedUrl?: string;
   facilityImage?: string;

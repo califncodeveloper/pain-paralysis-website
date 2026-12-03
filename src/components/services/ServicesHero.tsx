@@ -35,41 +35,41 @@ export const ServicesHero: React.FC = () => {
           {/* Eyebrow Badge */}
           <span className="mb-3 sm:mb-4 font-semibold tracking-[0.14em] uppercase text-xs sm:text-sm text-accent inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse" aria-hidden="true" />
-            14 SPECIALIZED HOSPITAL &amp; CLINICAL MODALITIES
+            SPECIALIZED HOSPITAL &amp; CLINICAL MODALITIES
           </span>
 
           {/* Main Hero Title */}
           <h1 className="font-heading font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-[56px] leading-[1.18] tracking-tight text-white text-balance">
-            From Pain to Power — Explore Our Hospital Services
+            From Pain to Power — Explore Hospital Services
           </h1>
 
           {/* Descriptive Subtitle */}
           <p className="mt-4 sm:mt-5 font-sans text-sm sm:text-base md:text-lg leading-relaxed text-teal-100/90 max-w-2xl text-balance">
-            Explore 25-bed 24-hour hospital inpatient care, robotic neuro rehabilitation, non-surgical spine decompression, and multidisciplinary pain management in Virugambakkam, Chennai.
+            Explore robotic neuro rehabilitation, advanced physiotherapy, inpatient specialty care, non-surgical spine decompression, and multidisciplinary pain management in Chennai.
           </p>
 
           {/* 3 Pillar Shortcut Pills */}
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="#services"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold backdrop-blur-md border border-white/15 transition-all"
-            >
-              <Bed className="w-3.5 h-3.5 text-accent" />
-              <span>Inpatient Hospital (25 Beds)</span>
-            </a>
-            <a
-              href="#services"
+              href="#services-catalog"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold backdrop-blur-md border border-white/15 transition-all"
             >
               <Cpu className="w-3.5 h-3.5 text-accent" />
               <span>Robotic Neuro Rehab</span>
             </a>
             <a
-              href="#services"
+              href="#services-catalog"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold backdrop-blur-md border border-white/15 transition-all"
+            >
+              <Bed className="w-3.5 h-3.5 text-accent" />
+              <span>Inpatient Specialty Care</span>
+            </a>
+            <a
+              href="#services-catalog"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold backdrop-blur-md border border-white/15 transition-all"
             >
               <ShieldCheck className="w-3.5 h-3.5 text-accent" />
-              <span>Non-Surgical Spine Decompression</span>
+              <span>Advanced Physiotherapy</span>
             </a>
           </div>
 

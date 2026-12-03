@@ -83,13 +83,15 @@ export const footerNavigation: FooterSection[] = [
 export const clinicContactInfo: ClinicContactInfo = {
   clinicName: "Pain & Paralysis Hospital",
   address: "Virugambakkam, Chennai, Tamil Nadu - 600092",
-  street: "Virugambakkam (Exact street address awaiting client confirmation)",
+  street: "Virugambakkam",
   area: "Virugambakkam",
   city: "Chennai",
   state: "Tamil Nadu",
   postalCode: "600092",
   phone: "8015559609",
   phoneDisplay: "+91 80155 59609",
+  secondaryPhone: "9677133564",
+  secondaryPhoneDisplay: "+91 96771 33564",
   mapsUrl: "https://share.google/5VIrbuVRpNjK02RIg",
   mapEmbedUrl:
     "https://maps.google.com/maps?q=PAIN+%26+PARALYSIS+HOSPITAL+Virugambakkam+Chennai&hl=en&t=&z=15&ie=UTF8&iwloc=&output=embed",
@@ -98,11 +100,11 @@ export const clinicContactInfo: ClinicContactInfo = {
     lat: 13.0489,
     lng: 80.1916,
   },
-  workingHours: "Hospital Care Available 24 Hours",
-  sundayHours: "24 Hours (25-Bed Hospital Care)",
+  workingHours: "Open Daily — Inpatient & Outpatient Care",
+  sundayHours: "Chennai, Tamil Nadu",
   awaitingConfirmation: false,
   authorizationStatus:
-    "25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai",
+    "Pain & Paralysis Hospital, Chennai",
 };
 
 export const socialLinks: SocialLink[] = [

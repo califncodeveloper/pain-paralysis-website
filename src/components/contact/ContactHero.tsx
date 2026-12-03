@@ -35,7 +35,7 @@ export const ContactHero: React.FC = () => {
           {/* Eyebrow Clinical Badge */}
           <span className="mb-3 sm:mb-4 font-semibold tracking-[0.14em] uppercase text-xs sm:text-sm text-accent inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
             <MessageSquare className="w-4 h-4 text-accent" aria-hidden="true" />
-            24/7 INPATIENT &amp; CLINICAL INQUIRIES
+            BOOK YOUR CONSULTATION
           </span>
 
           {/* Primary Page Heading */}
@@ -45,8 +45,26 @@ export const ContactHero: React.FC = () => {
 
           {/* Neutral Educational Description */}
           <p className="text-sm sm:text-base md:text-lg text-teal-100/90 leading-relaxed font-sans max-w-2xl mx-auto mb-6 sm:mb-8 font-normal">
-            Get in touch with our hospital clinical team in Virugambakkam, Chennai to discuss 25-bed inpatient admissions, robotic neuro rehabilitation, non-surgical spine decompression, or outpatient consultations.
+            Reach our hospital team in Chennai directly by phone or send an inquiry below to schedule your neuro rehabilitation, physiotherapy, or inpatient consultation.
           </p>
+
+          {/* Direct Phone Numbers */}
+          <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
+            <a
+              href="tel:8015559609"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-secondary hover:bg-accent hover:text-secondary font-semibold text-sm shadow-lg transition-all"
+            >
+              <Phone className="w-4 h-4 text-primary" aria-hidden="true" />
+              <span>+91 80155 59609</span>
+            </a>
+            <a
+              href="tel:9677133564"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/15 hover:bg-white text-white hover:text-secondary font-semibold text-sm border border-white/25 backdrop-blur-md shadow-lg transition-all"
+            >
+              <Phone className="w-4 h-4 text-accent" aria-hidden="true" />
+              <span>+91 96771 33564</span>
+            </a>
+          </div>
 
           {/* Semantic Accessible Breadcrumb Navigation */}
           <nav aria-label="Breadcrumbs">

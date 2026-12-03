@@ -54,19 +54,19 @@ export const contactServiceOptions: ServiceOption[] = [
 
 export const contactIntroPoints = [
   {
-    title: "Hospital & Inpatient Inquiries",
+    title: "Hospital & Inpatient Specialty",
     description:
-      "Direct admissions and consultations for our 25-bed, 24-hour hospital facility in Virugambakkam, Chennai.",
+      "Dedicated admissions and specialized rehabilitation programs for neuro recovery, paralysis, and chronic pain in Chennai.",
   },
   {
     title: "In-Person Clinical Assessment",
     description:
-      "Clinical consultations occur on-site at our Virugambakkam hospital to review personal case history, imaging reports, and discuss tailored care options.",
+      "Clinical consultations take place at our Chennai hospital to review your case history, imaging reports, and personalized treatment plan.",
   },
   {
-    title: "Hospital & Rehabilitation Scope",
+    title: "Robotic Neuro & Physiotherapy",
     description:
-      "Comprehensive hospital inpatient care, robotic neurological rehabilitation, computerized spinal decompression, and conservative pain management.",
+      "Comprehensive robotic neurological rehabilitation, advanced physiotherapy, spinal decompression, and non-surgical pain management.",
   },
 ];
 

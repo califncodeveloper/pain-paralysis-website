@@ -6,8 +6,8 @@ import { Container, Section, SectionHeading, Badge } from "@/components/ui";
 import { ServicesOverviewCard } from "./ServicesOverviewCard";
 
 const filterCategories = [
-  { id: "all", label: "All 14 Hospital Services" },
-  { id: "hospital", label: "Hospital & Inpatient Care" },
+  { id: "all", label: "All Hospital Services" },
+  { id: "hospital", label: "Inpatient Specialty Care" },
   { id: "neuro", label: "Neurological & Advanced Rehab" },
   { id: "pain", label: "Pain Management & Spine Care" },
 ];
@@ -57,20 +57,17 @@ export const ServicesGrid: React.FC = () => {
         <SectionHeading
           layout="split"
           eyebrow="Hospital Facilities &amp; Specialized Services"
-          title="Clinical Directory: All 14 Specialized Programs"
-          description="Explore our 24-hour hospital inpatient care, robotic neurological rehabilitation, computerized spinal decompression, and comprehensive pain management services in Virugambakkam, Chennai."
+          title="Hospital &amp; Specialized Rehabilitation Services"
+          description="Explore our robotic neurological rehabilitation, advanced physiotherapy, inpatient specialty care, computerized spinal decompression, and pain management services in Chennai."
           theme="dark"
           accent
           action={
             <div className="flex flex-wrap items-center gap-2">
               <Badge variant="accent" dot size="sm">
-                14 Bespoke Services
+                Robotic Neuro &amp; Physiotherapy
               </Badge>
               <Badge variant="surface" size="sm">
-                25 Beds • 24 Hours
-              </Badge>
-              <Badge variant="surface" size="sm">
-                Virugambakkam, Chennai
+                Chennai
               </Badge>
             </div>
           }

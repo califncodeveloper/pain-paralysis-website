@@ -13,7 +13,7 @@ KEY HOSPITAL INFORMATION:
 - Hospital Name: Pain & Paralysis Hospital
 - Facility: 25-Bedded, 24-Hour Hospital providing comprehensive Inpatient Care & Advanced Rehabilitation.
 - Location: Virugambakkam, Chennai, Tamil Nadu - 600092 (Near Koyambedu & Vadapalani).
-- 24/7 Telephone: +91 80155 59609 (or +91-80155-59609)
+- Telephone Helplines: +91 80155 59609 / +91 96771 33564
 - Email: info@painandparalysis.com
 - Working Hours: Open 24 Hours / 7 Days a week for Inpatient Care, Admissions & Emergency consultations.
 - Clinical Leadership: Dr. Dinesh Anandhan (Chiropractor & Physiotherapist, Pain Management & Spine Specialist).

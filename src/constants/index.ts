@@ -5,13 +5,14 @@
 export const SITE_CONFIG = {
   name: "Pain and Paralysis Hospital",
   description:
-    "25-Bedded, 24-Hour Hospital in Virugambakkam, Chennai specializing in Inpatient Care, Robotic Neuro Rehabilitation, and Comprehensive Pain Management.",
+    "Advanced Neuro Rehabilitation, Robotic Neuro Care, and Physiotherapy Hospital in Chennai.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://painandparalysis.com",
   ogImage: "/images/common/og-image.jpg",
   contact: {
     phone: "+91 80155 59609",
+    secondaryPhone: "+91 96771 33564",
     email: "info@painandparalysis.com",
-    address: "Virugambakkam, Chennai, Tamil Nadu - 600092",
+    address: "Chennai, Tamil Nadu - 600092",
   },
 } as const;
 
