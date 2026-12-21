@@ -1,147 +1,203 @@
-"use client";
+import React from "react";
+import {
+  ArrowRight,
+  BedDouble,
+  Brain,
+  HeartPulse,
+  CheckCircle2,
+  Activity,
+  Stethoscope,
+} from "lucide-react";
+import { Container, Button, SectionHeading } from "@/components/ui";
 
-import React, { useState } from "react";
-import { servicesData } from "@/data/services";
-import { Container, Button, SectionHeading, Badge } from "@/components/ui";
-import { ServiceCard } from "./ServiceCard";
+/**
+ * 4 Key Points shown under the section heading
+ * (Replace placeholder 4th item once confirmed by client)
+ */
+const keyHighlights = [
+  "Robotic Neuro Rehabilitation",
+  "Advanced Physiotherapy",
+  "Chiropractic",
+  "[PLACEHOLDER: 4th key point — to be confirmed]",
+];
 
-const categories = [
-  { id: "all", label: "All Hospital Services" },
-  { id: "hospital", label: "Inpatient Specialty Care" },
-  { id: "neuro", label: "Neurological & Advanced Rehab" },
-  { id: "pain", label: "Pain Management & Spine Care" },
+/**
+ * 3 Focus Areas (replacing the old filter tabs & 10+ service cards)
+ * Layout follows client's handwritten home page sketch (Image 1).
+ */
+const focusAreas = [
+  {
+    id: "inpatient-specialty-care",
+    title: "Inpatient Specialty Care",
+    description:
+      "Dedicated inpatient rehabilitation accommodations offering structured daily therapy, nursing support, and coordinated recovery.",
+    icon: BedDouble,
+  },
+  {
+    id: "neurological-advanced-rehab",
+    title: "Neurological & Advanced Rehabilitation",
+    description:
+      "Technology-assisted neuro recovery programs designed for stroke, spinal cord injury, and complex neurological conditions.",
+    icon: Brain,
+  },
+  {
+    id: "pain-management",
+    title: "Pain Management",
+    description:
+      "Non-surgical pain management and spine care protocols focused on relieving chronic discomfort and restoring mobility.",
+    icon: HeartPulse,
+  },
+];
+
+/**
+ * Conditions We Treat
+ * Core 4 from brief + additional 3 from client's handwritten sketch (Image 1).
+ * Easy to add/remove items here during upcoming revision rounds.
+ */
+const conditionsWeTreat = [
+  {
+    title: "Stroke Rehabilitation",
+    description: "Structured motor recovery and gait retraining after stroke.",
+    icon: Brain,
+  },
+  {
+    title: "Spinal Cord Injury",
+    description: "Intensive neurological rehabilitation for strength and independence.",
+    icon: Activity,
+  },
+  {
+    title: "Parkinsonism",
+    description: "Balance, posture, and mobility training tailored to movement disorders.",
+    icon: Stethoscope,
+  },
+  {
+    title: "Post-operative Care",
+    description: "Guided rehabilitation supporting safe recovery after surgery.",
+    icon: HeartPulse,
+  },
+  {
+    title: "Orthopedic Rehabilitation",
+    description: "Joint, muscle, and spine recovery for injury and mobility restoration.",
+    icon: CheckCircle2,
+  },
+  {
+    title: "Accident Brain Injury Care",
+    description: "Multidisciplinary neurological care for traumatic brain injury recovery.",
+    icon: Brain,
+  },
+  {
+    title: "Pain Management",
+    description: "Conservative, non-surgical care for acute and chronic pain conditions.",
+    icon: HeartPulse,
+  },
 ];
 
 export const ServicesSection: React.FC = () => {
-  const [activeCategory, setActiveCategory] = useState("all");
-
-  const filteredServices = servicesData.filter((service) => {
-    if (activeCategory === "all") return true;
-    if (activeCategory === "hospital") {
-      return service.slug === "inpatient-care";
-    }
-    if (activeCategory === "neuro") {
-      return (
-        service.slug === "robotic-neuro-rehabilitation" ||
-        service.slug === "neuro-physiotherapy" ||
-        service.slug === "advanced-physiotherapy" ||
-        service.slug === "advanced-3d-gait-analysis" ||
-        service.slug === "biofeedback" ||
-        service.slug === "high-frequency-emg"
-      );
-    }
-    if (activeCategory === "pain") {
-      return (
-        service.slug === "pain-management" ||
-        service.slug === "advanced-spine-decompression" ||
-        service.slug === "advanced-chiropractor" ||
-        service.slug === "advanced-knee-decompression" ||
-        service.slug === "advanced-laser-treatment" ||
-        service.slug === "advanced-aquatic-therapy" ||
-        service.slug === "pelvic-floor-therapy"
-      );
-    }
-    return true;
-  });
-
-  const featuredService = servicesData.find(
-    (s) => s.slug === "inpatient-care"
-  );
-  const remainingServices =
-    activeCategory === "all"
-      ? servicesData.filter((s) => s.slug !== "inpatient-care")
-      : filteredServices;
-
   return (
     <section
       id="services"
-      className="py-20 lg:py-28 bg-white relative overflow-hidden scroll-mt-20 sm:scroll-mt-24"
+      className="py-16 sm:py-20 lg:py-24 bg-white relative overflow-hidden scroll-mt-20 sm:scroll-mt-24"
     >
       <Container wide>
-        {/* Editorial Split Header */}
+        {/* B. Section Heading & Intro Line (kept exactly as requested) */}
         <SectionHeading
-          layout="split"
-          eyebrow="Hospital Care & Specialized Services"
-          title="Hospital & Specialized Rehabilitation Services"
-          description="Comprehensive robotic neurological rehabilitation, advanced physiotherapy, inpatient specialty care, and non-surgical pain management programs in Chennai."
+          eyebrow="Hospital Care & Specialised Services"
+          title="Hospital and Specialised Rehabilitation Services"
+          description="Comprehensive robotic neuro rehabilitation, advanced physiotherapy, inpatient facility and non-surgical pain management programs in Chennai."
+          align="center"
           accent
-          action={
-            <div className="flex flex-wrap items-center gap-2 pt-2">
-              <Badge variant="primary" dot size="sm">
-                Robotic Neuro &amp; Physiotherapy
-              </Badge>
-              <Badge variant="surface" size="sm">
-                Chennai
-              </Badge>
-            </div>
-          }
         />
 
-        {/* Category Filter Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 sm:mb-12 no-scrollbar">
-          {categories.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setActiveCategory(cat.id)}
-              className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide transition-all whitespace-nowrap cursor-pointer ${
-                activeCategory === cat.id
-                  ? "bg-secondary text-white shadow-md"
-                  : "bg-[#F8FBFB] text-text hover:bg-black/5 hover:text-secondary border border-black/5"
-              }`}
+        {/* 4 Key Points (replacing old "Robotic Neuro Physiotherapy" bullet) */}
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl mx-auto">
+          {keyHighlights.map((point, index) => (
+            <div
+              key={point}
+              className="flex items-center gap-3 rounded-2xl border border-[#105156]/12 bg-[#F8FBFB] px-4 py-3.5 text-sm font-semibold text-secondary shadow-xs"
             >
-              {cat.label}
-            </button>
-          ))}
-        </div>
-
-        {/* Featured Marquee Service Card (Displayed when 'All' is active) */}
-        {activeCategory === "all" && featuredService && (
-          <div className="mb-8">
-            <ServiceCard service={featuredService} featured priority />
-          </div>
-        )}
-
-        {/* Grid of Remaining / Filtered Services */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {remainingServices.map((service, index) => (
-            <div key={service.id} className="flex">
-              <ServiceCard service={service} priority={index < 4} />
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary text-xs font-bold">
+                {index + 1}
+              </span>
+              <span className="leading-snug">{point}</span>
             </div>
           ))}
         </div>
 
-        {/* Bottom Banner: View Full Services Catalog & Consultation */}
-        <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#105156] to-[#0c3d41] text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div className="space-y-1.5 text-center md:text-left">
-            <h3 className="font-heading text-xl sm:text-2xl font-semibold text-white">
-              Unsure which clinical therapy is indicated for your condition?
+        {/* D. 3 Focus Areas */}
+        <div className="mt-14 lg:mt-16 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+          {focusAreas.map((area) => {
+            const Icon = area.icon;
+            return (
+              <div
+                key={area.id}
+                className="group rounded-3xl border border-[#105156]/12 bg-white p-7 sm:p-8 shadow-[0_8px_30px_rgba(16,81,86,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_18px_40px_rgba(28,170,182,0.12)]"
+              >
+                <div className="mb-5 flex h-13 w-13 items-center justify-center rounded-2xl bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+                  <Icon className="h-6 w-6" aria-hidden="true" />
+                </div>
+                <h3 className="font-heading text-xl sm:text-2xl font-semibold text-secondary mb-3">
+                  {area.title}
+                </h3>
+                <p className="text-sm sm:text-[15px] text-text/80 leading-relaxed font-sans">
+                  {area.description}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* E. Conditions We Treat */}
+        <div className="mt-16 lg:mt-20 pt-14 border-t border-[#105156]/10">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <span className="inline-block text-xs font-semibold uppercase tracking-[0.14em] text-primary mb-2">
+              Specialised Care
+            </span>
+            <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-semibold text-secondary">
+              Conditions We Treat
             </h3>
-            <p className="text-xs sm:text-sm text-teal-100/80 max-w-xl">
-              Schedule a comprehensive clinical assessment with Dr. Dinesh Anandhan to evaluate your MRI, symptoms, and functional movement goals.
+            <p className="mt-2.5 text-sm sm:text-base text-text/75 font-sans">
+              Targeted rehabilitation programs for neurological, spinal, orthopedic, and post-operative recovery.
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
-            <Button
-              href="/contact-us"
-              variant="white"
-              size="md"
-              rounded="full"
-              className="font-semibold shadow hover:bg-primary hover:!text-white"
-            >
-              Request Consultation
-            </Button>
-            <Button
-              href="/services"
-              variant="outline"
-              size="md"
-              rounded="full"
-              className="border-white/30 !text-white hover:bg-white/10"
-            >
-              Full Catalog Details
-            </Button>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            {conditionsWeTreat.map((condition) => {
+              const Icon = condition.icon;
+              return (
+                <div
+                  key={condition.title}
+                  className="flex items-start gap-3.5 rounded-2xl border border-[#105156]/10 bg-[#F8FBFB] p-5 transition-all hover:border-primary/35 hover:bg-white hover:shadow-md"
+                >
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <h4 className="font-heading text-base font-semibold text-secondary leading-snug mb-1">
+                      {condition.title}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-text/75 leading-relaxed font-sans">
+                      {condition.description}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
           </div>
+        </div>
+
+        {/* F. Single Prominent "Explore Our Main Services" Button */}
+        <div className="mt-12 sm:mt-14 flex justify-center">
+          <Button
+            href="/services"
+            variant="primary"
+            size="lg"
+            rounded="full"
+            icon={<ArrowRight className="w-5 h-5" />}
+            iconPosition="right"
+            className="font-semibold px-8 sm:px-10 shadow-lg hover:shadow-xl"
+          >
+            Explore Our Main Services
+          </Button>
         </div>
       </Container>
     </section>

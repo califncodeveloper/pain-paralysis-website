@@ -1,101 +1,83 @@
-"use client";
-
-import React, { useState } from "react";
-import { servicesData } from "@/data/services";
-import { Container, Section, SectionHeading, Badge } from "@/components/ui";
-import { ServicesOverviewCard } from "./ServicesOverviewCard";
-
-const filterCategories = [
-  { id: "all", label: "All Hospital Services" },
-  { id: "hospital", label: "Inpatient Specialty Care" },
-  { id: "neuro", label: "Neurological & Advanced Rehab" },
-  { id: "pain", label: "Pain Management & Spine Care" },
-];
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { Activity, ArrowRight } from "lucide-react";
+import { equipmentServicesData } from "@/data/equipment-services";
+import { Container, Section, SectionHeading } from "@/components/ui";
 
 export const ServicesGrid: React.FC = () => {
-  const [selectedFilter, setSelectedFilter] = useState("all");
-
-  const filteredServices = servicesData.filter((service) => {
-    if (selectedFilter === "all") return true;
-    if (selectedFilter === "hospital") {
-      return service.slug === "inpatient-care";
-    }
-    if (selectedFilter === "neuro") {
-      return (
-        service.slug === "robotic-neuro-rehabilitation" ||
-        service.slug === "neuro-physiotherapy" ||
-        service.slug === "advanced-physiotherapy" ||
-        service.slug === "advanced-3d-gait-analysis" ||
-        service.slug === "biofeedback" ||
-        service.slug === "high-frequency-emg"
-      );
-    }
-    if (selectedFilter === "pain") {
-      return (
-        service.slug === "pain-management" ||
-        service.slug === "advanced-spine-decompression" ||
-        service.slug === "advanced-chiropractor" ||
-        service.slug === "advanced-knee-decompression" ||
-        service.slug === "advanced-laser-treatment" ||
-        service.slug === "advanced-aquatic-therapy" ||
-        service.slug === "pelvic-floor-therapy"
-      );
-    }
-    return true;
-  });
-
   return (
     <Section
       id="services-catalog"
       background="secondary"
       spacing="default"
       className="scroll-mt-20 sm:scroll-mt-24 border-b border-white/10"
-      aria-label="Clinical Treatment Services Showcase"
+      aria-label="Hospital Equipment and Clinical Modalities"
     >
       <Container wide>
-        {/* Section Header */}
         <SectionHeading
-          layout="split"
-          eyebrow="Hospital Facilities &amp; Specialized Services"
-          title="Hospital &amp; Specialized Rehabilitation Services"
-          description="Explore our robotic neurological rehabilitation, advanced physiotherapy, inpatient specialty care, computerized spinal decompression, and pain management services in Chennai."
+          eyebrow="Equipment &amp; Modalities"
+          title="Specialised Equipment &amp; Clinical Modalities"
+          description="Explore the rehabilitation equipment and treatment modalities available at Pain &amp; Paralysis Hospital."
           theme="dark"
+          align="center"
           accent
-          action={
-            <div className="flex flex-wrap items-center gap-2">
-              <Badge variant="accent" dot size="sm">
-                Robotic Neuro &amp; Physiotherapy
-              </Badge>
-              <Badge variant="surface" size="sm">
-                Chennai
-              </Badge>
-            </div>
-          }
         />
 
-        {/* Filter Bar */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-10 no-scrollbar">
-          {filterCategories.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setSelectedFilter(cat.id)}
-              className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide transition-all whitespace-nowrap cursor-pointer ${
-                selectedFilter === cat.id
-                  ? "bg-primary text-white shadow-lg"
-                  : "bg-white/10 text-white hover:bg-white/20 border border-white/10"
-              }`}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-7">
+          {equipmentServicesData.map((item, index) => (
+            <div
+              key={item.id}
+              className="group relative flex h-full w-full flex-col overflow-hidden rounded-2xl bg-white/95 border border-white/10 shadow-[0_4px_20px_rgba(0,0,0,0.18)] transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-primary/60 hover:shadow-[0_20px_40px_rgba(28,170,182,0.25)]"
             >
-              {cat.label}
-            </button>
-          ))}
-        </div>
+              <div
+                className="h-1 w-full bg-transparent transition-colors duration-300 group-hover:bg-primary"
+                aria-hidden="true"
+              />
 
-        {/* 11 Services Responsive Multi-Column Grid */}
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-8">
-          {filteredServices.map((service, index) => (
-            <div key={service.id} className="flex h-full">
-              <ServicesOverviewCard service={service} priority={index < 4} />
+              {/* Placeholder Equipment Image */}
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-secondary/20">
+                <Image
+                  src={item.image}
+                  alt={item.imageAlt}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  priority={index < 4}
+                />
+                <div
+                  className="absolute top-3 right-3 z-10 flex h-9 w-9 items-center justify-center rounded-xl bg-primary shadow-md"
+                  aria-hidden="true"
+                >
+                  <Activity className="h-4 w-4 text-white" />
+                </div>
+                {item.isPlaceholderImage && (
+                  <span className="absolute bottom-2.5 left-2.5 z-10 rounded-md bg-black/65 px-2.5 py-1 text-[10px] font-medium text-white backdrop-blur-xs">
+                    Placeholder photo
+                  </span>
+                )}
+              </div>
+
+              {/* Modality Content */}
+              <div className="flex flex-1 flex-col p-5 bg-white text-secondary">
+                <span className="mb-1.5 block text-[11px] font-semibold uppercase tracking-wider text-primary">
+                  {item.category}
+                </span>
+                <h3 className="font-heading text-lg font-semibold leading-snug text-secondary">
+                  {item.title}
+                </h3>
+                <p className="mt-2 flex-1 font-sans text-xs sm:text-sm leading-relaxed text-text/80">
+                  {item.description}
+                </p>
+
+                <Link
+                  href="/contact-us"
+                  className="mt-4 flex items-center justify-between border-t border-black/[0.08] pt-3.5 text-xs sm:text-sm font-semibold text-primary transition-colors hover:text-secondary"
+                >
+                  <span>Enquire About This Modality</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
             </div>
           ))}
         </div>

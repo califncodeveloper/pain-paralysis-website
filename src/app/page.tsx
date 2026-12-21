@@ -1,37 +1,43 @@
 import type { Metadata } from "next";
 import {
-  HeroSection,
+  HeroSlider,
   ServicesSection,
   AboutSection,
-  TeamSection,
+  ClinicalInvestigationSection,
   WhatWeDoSection,
-  BeforeAfterSection,
-  TestimonialsSection,
-  LocationSection,
-  FAQSection,
+  ClinicalLeadershipSection,
+  TeamSection,
 } from "@/components/home";
 
 export const metadata: Metadata = {
-  title: "Pain & Paralysis Hospital | Advanced Neuro Rehabilitation & Physiotherapy Chennai",
+  title: "Pain & Paralysis Hospital | Advanced Neuro Rehabilitation, Pain Management & Spine Care",
   description:
-    "Pain & Paralysis Hospital in Chennai specializing in Advanced Neuro Rehabilitation, Robotic Neuro Care, Advanced Physiotherapy, and Inpatient Specialty Care.",
+    "Pain & Paralysis Hospital in Virugambakkam, Chennai — specialising in Advanced Neuro Rehabilitation, Pain Management, Spine Care, and Robotic Neuro Recovery.",
   alternates: {
     canonical: "https://painandparalysis.com",
   },
 };
 
+/**
+ * Home Page Section Order:
+ * A. Hero Image Slider (Neuro Rehabilitation / Pain Management / Spine Care)
+ * B–F. Hospital & Specialised Rehabilitation Services (4 key points, 3 focus areas, Conditions We Treat, Explore Our Main Services CTA)
+ * G. Why Pain and Paralysis
+ * I. Clinical Investigation (placed immediately after Why Pain and Paralysis)
+ * H. Our Treatment Methodology
+ * J. Clinical Leadership
+ * K. Meet Our Doctor (followed by existing Footer)
+ */
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
+      <HeroSlider />
       <ServicesSection />
       <AboutSection />
-      <TeamSection />
+      <ClinicalInvestigationSection />
       <WhatWeDoSection />
-      <BeforeAfterSection />
-      <TestimonialsSection />
-      <LocationSection />
-      <FAQSection />
+      <ClinicalLeadershipSection />
+      <TeamSection />
     </>
   );
 }

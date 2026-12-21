@@ -198,7 +198,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
                   <div className="mb-3 sm:mb-4">
                     <span className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-full bg-primary/20 border border-primary/40 text-accent text-xs sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm">
                       <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-                      Integrated Spine &amp; Paralysis Care
+                      Pain &amp; Paralysis Hospital • Chennai
                     </span>
                   </div>
 
@@ -234,7 +234,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
                       size="lg"
                       className="border-white/70 !text-white hover:bg-white hover:!text-secondary"
                     >
-                      Explore Treatments
+                      Explore Our Main Services
                     </Button>
                   </div>
                 </div>

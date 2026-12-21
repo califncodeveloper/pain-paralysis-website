@@ -99,7 +99,7 @@ export const TeamSection: React.FC = () => {
         {/* Section Header with mobileMedia rendered between title & description on mobile */}
         <SectionHeading
           eyebrow="CLINICAL LEADERSHIP"
-          title="Meet Our Lead Specialist"
+          title="Meet Our Doctor"
           mobileMedia={renderDoctorPortrait(true)}
           description="Dr. Dinesh Anandhan directs clinical protocols across non-surgical spine care, robotic neuro rehabilitation, and comprehensive inpatient recovery at Pain & Paralysis Hospital."
           align="center"

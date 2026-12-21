@@ -35,17 +35,17 @@ export const ServicesHero: React.FC = () => {
           {/* Eyebrow Badge */}
           <span className="mb-3 sm:mb-4 font-semibold tracking-[0.14em] uppercase text-xs sm:text-sm text-accent inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse" aria-hidden="true" />
-            SPECIALIZED HOSPITAL &amp; CLINICAL MODALITIES
+            Specialised Hospital and Clinical Modalities
           </span>
 
           {/* Main Hero Title */}
           <h1 className="font-heading font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-[56px] leading-[1.18] tracking-tight text-white text-balance">
-            From Pain to Power — Explore Hospital Services
+            From Pain to Power – Explore Hospital Services
           </h1>
 
           {/* Descriptive Subtitle */}
           <p className="mt-4 sm:mt-5 font-sans text-sm sm:text-base md:text-lg leading-relaxed text-teal-100/90 max-w-2xl text-balance">
-            Explore robotic neuro rehabilitation, advanced physiotherapy, inpatient specialty care, non-surgical spine decompression, and multidisciplinary pain management in Chennai.
+            Explore the advanced rehabilitation equipment and clinical modalities available at Pain &amp; Paralysis Hospital, Chennai.
           </p>
 
           {/* 3 Pillar Shortcut Pills */}

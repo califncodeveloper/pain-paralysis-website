@@ -1,60 +1,47 @@
 import type { HeroSlideItem } from "@/types";
 
+/**
+ * Home Page Hero Slider — 3 Auto-Rotating Slides
+ * Swap `image` paths below once the client sends final real photos.
+ */
 export const heroSlidesData: HeroSlideItem[] = [
   {
-    id: "hero-slide-1",
+    id: "hero-slide-neuro-rehab",
     slideNumber: 1,
-    heading: "Experience Relief & Wellness with Expert Chiropractic Care!",
+    heading: "Advanced Neuro Rehabilitation",
     supportingText:
-      "Comprehensive spine and joint adjustments engineered to eliminate chronic pain, restore mobility, and improve nervous system function.",
-    buttonLabel: "Book Appointment",
+      "Robotic neuro recovery and specialised rehabilitation for stroke, spinal cord injury, and neurological conditions.",
+    buttonLabel: "Book Your Consultation",
     destinationRoute: "/contact-us",
-    image: "/images/hero/hero-slide-01.webp",
-    imageAlt: "Chiropractic spinal manipulation therapy session",
+    // [PLACEHOLDER IMAGE] Swap with final Neuro Rehabilitation photo
+    image: "/images/services/neuro-physiotherapy.webp",
+    imageAlt:
+      "Neuro Rehabilitation therapy placeholder photo — replace with final hospital Neuro Rehabilitation image",
   },
   {
-    id: "hero-slide-2",
+    id: "hero-slide-pain-management",
     slideNumber: 2,
-    heading: "Recover. Restore. Rejuvenate, reduce pain, and enhance your well-being",
+    heading: "Pain Management",
     supportingText:
-      "Personalized clinical rehabilitation protocols restoring physical vitality and independence through non-surgical clinical precision.",
-    buttonLabel: "Book Appointment",
+      "Targeted, non-surgical pain relief programs designed to reduce chronic pain and restore daily comfort.",
+    buttonLabel: "Book Your Consultation",
     destinationRoute: "/contact-us",
+    // [PLACEHOLDER IMAGE] Swap with final Pain Management photo
     image: "/images/hero/hero-slide-02.webp",
-    imageAlt: "Clinical physical rehabilitation therapy",
+    imageAlt:
+      "Pain Management treatment placeholder photo — replace with final hospital Pain Management image",
   },
   {
-    id: "hero-slide-3",
+    id: "hero-slide-spine-care",
     slideNumber: 3,
-    heading: "Unlock healing with advanced therapies—innovative treatments and personalize care",
+    heading: "Spine Care",
     supportingText:
-      "Cutting-edge robotic physiotherapy, deep tissue thermotherapy, and neuromuscular re-education tailored to your diagnosis.",
-    buttonLabel: "Book Appointment",
+      "Precision spinal decompression, chiropractic care, and advanced physiotherapy for lasting spine health.",
+    buttonLabel: "Book Your Consultation",
     destinationRoute: "/contact-us",
-    image: "/images/hero/hero-slide-03.webp",
-    imageAlt: "Advanced clinical physiotherapy and spine care",
-  },
-  {
-    id: "hero-slide-4",
-    slideNumber: 4,
-    heading: "Heal with water—improve mobility, ease pain, and relax.",
-    supportingText:
-      "Temperature-controlled aquatic therapy pool unloads joint pressure, enabling rapid recovery for severe mobility impairments.",
-    buttonLabel: "Book Appointment",
-    destinationRoute: "/contact-us",
-    image: "/images/hero/hero-slide-04.webp",
-    imageAlt: "Aquatic therapy pool rehabilitation",
-  },
-  {
-    id: "hero-slide-5",
-    slideNumber: 5,
-    heading: "Improve your posture, enhance your well-being! Discover effective solutions",
-    supportingText:
-      "Computerized 3D postural analysis and targeted alignment therapy eliminating forward head posture and chronic back strain.",
-    buttonLabel: "Book Appointment",
-    destinationRoute: "/contact-us",
-    image: "/images/hero/hero-slide-05.webp",
-    imageAlt: "Doctor consultation and postural examination",
+    // [PLACEHOLDER IMAGE] Swap with final Spine Care photo
+    image: "/images/hero/hero-slide-01.webp",
+    imageAlt:
+      "Spine Care treatment placeholder photo — replace with final hospital Spine Care image",
   },
 ];
-

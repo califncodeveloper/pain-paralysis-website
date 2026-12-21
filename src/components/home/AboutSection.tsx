@@ -81,12 +81,12 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-7 flex flex-col items-start space-y-5 sm:space-y-6">
             {/* Section Tag */}
             <Badge variant="primary" dot size="md">
-              About Our Hospital
+              Advanced Neuro Rehabilitation
             </Badge>
 
             {/* Section Heading */}
             <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[44px] font-semibold leading-[1.18] tracking-tight text-secondary">
-              A Specialized Clinical Path to Restoring Spine &amp; Neurological Function.
+              Why Pain and Paralysis
             </h2>
 
             {/* Mobile / Tablet Image: Positioned strictly between Section Title and Description */}

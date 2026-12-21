@@ -33,18 +33,19 @@ export const GalleryAwards: React.FC<GalleryAwardsProps> = ({
           className="mb-10 sm:mb-14"
         />
 
-        {/* 5-Item Responsive Grid: Desktop (3 + 2 centered), Tablet (2 cols), Mobile (1 col) */}
+        {/* Responsive Grid: Keeps 3+2 centered look for 5 items and scales cleanly for any number of future photos */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 sm:gap-8 items-stretch">
           {awards.map((award, index) => {
+            const isFiveItems = awards.length === 5;
             let gridSpanClasses = "lg:col-span-2";
-            if (index === 3) {
+            if (isFiveItems && index === 3) {
               gridSpanClasses = "lg:col-span-2 lg:col-start-2";
-            } else if (index === 4) {
-              gridSpanClasses = "lg:col-span-2";
+            } else if (awards.length % 3 === 1 && index === awards.length - 1) {
+              gridSpanClasses = "lg:col-span-2 lg:col-start-3";
             }
 
             const tabletSpanClass =
-              index === 4
+              awards.length % 2 === 1 && index === awards.length - 1
                 ? "md:col-span-2 md:max-w-md md:mx-auto w-full"
                 : "";
 

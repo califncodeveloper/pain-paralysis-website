@@ -1,9 +1,11 @@
 export * from "./HeroSection";
-export { HeroSection as HeroSlider } from "./HeroSection";
+export { HeroSlider } from "./HeroSlider";
 export * from "./TrustHighlights";
 export * from "./ServiceCard";
 export * from "./ServicesSection";
 export * from "./AboutSection";
+export * from "./ClinicalInvestigationSection";
+export * from "./ClinicalLeadershipSection";
 export * from "./WhatWeDoSection";
 export * from "./BeforeAfterSection";
 export * from "./TestimonialsSection";
